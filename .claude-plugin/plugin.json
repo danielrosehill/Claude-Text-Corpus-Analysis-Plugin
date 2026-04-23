@@ -8,10 +8,7 @@
     "url": "https://danielrosehill.com"
   },
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/danielrosehill/Text-Corpus-Analysis"
-  },
+  "repository": "https://github.com/danielrosehill/Text-Corpus-Analysis",
   "keywords": [
     "nlp",
     "text-analysis",
