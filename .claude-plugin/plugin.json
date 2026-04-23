@@ -1,0 +1,25 @@
+{
+  "name": "text-corpus-analysis",
+  "description": "Skills for analyzing large text corpora — topic modeling, NER, categorization, taxonomy derivation, word frequency, synonym clustering, parametric and correlation analysis. Supports classical NLP, local LLMs, and cloud LLMs (OpenRouter) with explicit cost-awareness for large runs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "public@danielrosehill.com",
+    "url": "https://danielrosehill.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielrosehill/Text-Corpus-Analysis"
+  },
+  "keywords": [
+    "nlp",
+    "text-analysis",
+    "topic-modeling",
+    "ner",
+    "taxonomy",
+    "categorization",
+    "corpus",
+    "llm"
+  ]
+}
