@@ -35,3 +35,7 @@ Claude Code plugin: reusable task definitions for text corpus and topic analysis
 3. `suggest-categories` or `define-taxonomy` — derive structure from a stratified sample.
 4. `categorize-corpus` — apply the structure to the whole corpus.
 5. `trend-analysis` / `correlation-analysis` — analyze the categorized corpus over time.
+
+## Complementary plugins
+
+- [`transcription-pipeline`](https://github.com/danielrosehill/Transcription-Pipeline): Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe…
